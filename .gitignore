@@ -168,3 +168,6 @@ wenv/
 bar_profile/
 ext_profile/
 .bar_session
+
+# Virtual environments, caches, secrets
+.venv/
